@@ -1,0 +1,137 @@
+.trending {
+    position: relative;
+}
+
+.trending-sushi,
+.trending-drink {
+    display: flex;
+    align-items: center;
+}
+
+.trending__content {
+    flex: 1;
+    padding: 64px;
+}
+
+.trending .trending__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 32px;
+
+    list-style: none;
+}
+
+.trending__list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    font-family: var(--plus-jakarta-sans);
+    font-size: 18px;
+    color: var(--secondary-color);
+}
+
+.trending__icon {
+    flex: none;
+    width: 32px;
+    height: 32px;
+
+    border-radius: 50%;
+    background: var(--primary-color);
+}
+
+.trending__icon img {
+    width: 13px;
+    height: 10px;
+}
+
+.trending__image {
+    flex: 1;
+    min-height: 560px;
+    position: relative;
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.trending-sushi .trending__image {
+    background-image: url("../../assets/japanese_sushi.png");
+}
+
+.trending-drink .trending__image {
+    background-image: url("../../assets/japanese_drinks.png");
+}
+
+.trending__image > img {
+    width: 340px;
+    max-width: 70%;
+    height: auto;
+    object-fit: contain;
+}
+
+.trending__arrow {
+    position: absolute;
+    opacity: 0.6;
+}
+
+.trending__arrow img {
+    display: block;
+}
+
+.trending__arrow-left {
+    left: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.trending__arrow-left img,
+.trending__arrow-right img {
+    height: 360px;
+}
+
+.trending__arrow-right {
+    right: 24px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.trending__arrow-bottom {
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.trending__arrow-top {
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.trending__arrow-bottom img,
+.trending__arrow-top img {
+    width: 360px;
+}
+
+.trending__discover {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: 2;
+
+    width: 120px;
+    height: 120px;
+    margin: -60px 0 0 -60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: var(--secondary-color);
+
+    font-family: var(--plus-jakarta-sans);
+    font-weight: 500;
+    font-size: 18px;
+    color: var(--color-white);
+}
